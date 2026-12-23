@@ -3,12 +3,11 @@
   "file ending": ".xml",
   "file prefix": "orlando_",
   "ignored files": {
-    "fielmi": "Michael Field - corresponds to two people and doesn't distinguish between the two"
   },
   "special": {
     "fielmi": "Michael Field - corresponds to two people and doesn't distinguish between the two",
-    "clerag": "Agnes Mary Clerke - Multiple Death tags",
-    "tautje": "Jemima Tautphoeus - Multiple Death tags"
+    "cooped": "Edith of MF",
+    "bradka": "Katherine Bradley"
   },
   "graffles": {
     "seacma": "Mary Seacole - Forebear graffle",
